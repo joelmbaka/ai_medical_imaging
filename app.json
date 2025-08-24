@@ -33,6 +33,13 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "This app accesses your photos to analyze medical images for diagnostic purposes.",
+          "cameraPermission": "This app accesses your camera to capture medical images for diagnostic analysis."
+        }
       ]
     ],
     "experiments": {
